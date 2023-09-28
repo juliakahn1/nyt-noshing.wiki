@@ -1,4 +1,4 @@
-# Home
+# NYT Noshing
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
