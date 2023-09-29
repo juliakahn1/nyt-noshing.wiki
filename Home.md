@@ -1,7 +1,6 @@
 # NYT Noshing Design Documents
 
-_WIP_
-+ [NYT Noshing live](google.com)
+_WIP_: [NYT Noshing live](google.com)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
