@@ -46,6 +46,7 @@
 
 * `has_many :recipes` 
 * `has_many :boxes`
+* `unique index on :recipe_id and :recipe_box_id` (so recipe cannot be added to a recipe box more than once)
 
 
 ### `users`
