@@ -36,7 +36,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 * `belongs_to :user`
 
 
-## `recipes_in_boxes`
+### `recipes_in_boxes`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
