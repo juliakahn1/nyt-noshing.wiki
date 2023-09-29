@@ -6,6 +6,8 @@
 |-----------------|---------------|---------------------------|
 | `id`            | bigint        | not null, primary key     |
 | `name`          | string        | not null, indexed, unique |
+| `author`        | string        | not null,                 |
+| `blurb`         | text          | not null,                 |
 | `ingredients`   | text          | not null                  |
 | `preparation`   | text          | not null                  |
 | `rating`        | integer       | not null                  |
