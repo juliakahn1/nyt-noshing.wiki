@@ -2,7 +2,7 @@
 
 _WIP:_ [NYT Noshing live](google.com)
 
-+ [MVP List](mvp-list)
++ [Features List](features-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
