@@ -28,7 +28,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
-| `user_id`       | bigint        | not null, unique      |
+| `user_id`       | bigint        | not null, indexed, foreign_key|
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
@@ -41,8 +41,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
-| `recipe_id`     | bigint        | not null              |
-| `recipe_box_id` | bigint        | not null              |
+| `recipe_id`     | bigint        | not null, indexed, foreign_key|
+| `recipe_box_id` | bigint        | not null, indexed, foreign_key|
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 |                 |               |                       |
@@ -59,8 +59,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `id`              | bigint        | not null, primary key      |
 | `email`           | string        | not null, indexed, unique  |
 | `password_digest` | string        | not null                   |
-| `recipe_box_id`   | bigint        | not null, indexed, uniqued |
-| `session_token`   | string        | not null, indexed, uniqued |
+| `recipe_box_id`   | bigint        | not null, indexed, foreign_key|
+| `session_token`   | string        | not null, indexed, unique  |
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
 
@@ -75,8 +75,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
 | `body`          | text          | not null              |
-| `user_id`       | bigint        | not null              |
-| `recipe_id`     | bigint        | not null              |
+| `user_id`       | bigint        | not null, indexed, foreign_key|
+| `recipe_id`     | bigint        | not null, indexed, foreign_key|
 
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
