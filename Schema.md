@@ -1,5 +1,8 @@
 # Postgres database schema
 
+**To add:**
+How to incorporate the `recipes_in_boxes` join table between `recipes` and `recipe_boxes`
+
 ### `recipes`
 
 | **column name** | **data type** | **details**               |
