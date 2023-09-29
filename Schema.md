@@ -19,6 +19,35 @@
 * `has_many :recipe_boxes`
 * `has_many :comments`
 
+
+### `recipe_boxes`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `user_id`       | bigint        | not null, unique      |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+* `has_many :recipes`
+* `belongs_to :user`
+
+
+## `recipes_in_boxes`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `recipe_id`     | bigint        | not null              |
+| `recipe_box_id` | bigint        | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+|                 |               |                       |
+
+* `has_many :recipes` 
+* `has_many :boxes`
+
+
 ### `users`
 
 | **column name**   | **data type** | **details**                |
@@ -32,16 +61,8 @@
 | `updated_at`      | datetime      | not null                   |
 
 * `has_many :comments`
-* `has_one :recipe_box`
-
-### `recipe_boxes`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `user_id`       | bigint        | not null, unique      |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+* `has_one :recipe_box, dependent: :destroy`
+* `has_many :recipes, through :recipe_box`
 
 
 ### `comments`
@@ -54,4 +75,4 @@
 | `recipe_id`     | bigint        | not null              |
 
 * `belongs_to :recipe`
-* `belongs_to :user`
+* `belongs_to :user, dependent: :destroy`
