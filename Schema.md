@@ -9,6 +9,7 @@
 | `author`        | string        | not null,                 |
 | `blurb`         | text          | not null,                 |
 | `ingredients`   | text          | not null                  |
+| `cook_time`     | string        | not null                  |
 | `preparation`   | text          | not null                  |
 | `rating`        | integer       | not null                  |
 | `tags`          | string        | not null                  |
@@ -22,6 +23,11 @@
 | `id`              | bigint        | not null, primary key      |
 | `email`           | string        | not null, indexed, unique  |
 | `password_digest` | string        | not null                   |
+| `recipe_box_id`   | integer       | not null, indexed, uniqued |
 | `session_token`   | string        | not null, indexed, uniqued |
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
+
+### `recipe_boxes`
+
+### `comments`
