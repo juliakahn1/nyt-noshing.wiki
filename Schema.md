@@ -43,7 +43,6 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-* `belongs_to :user`
 
 ### `comments`
 
@@ -55,4 +54,4 @@
 | `recipe_id`     | bigint        | not null              |
 
 * `belongs_to :recipe`
-* `has_one :user`
+* `belongs_to :user`
