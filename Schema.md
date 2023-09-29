@@ -16,6 +16,9 @@
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
+* `has_many :recipe_boxes`
+* `has_many :comments`
+
 ### `users`
 
 | **column name**   | **data type** | **details**                |
@@ -28,6 +31,9 @@
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
 
+* `has_many :comments`
+* `has_one :recipe_box`
+
 ### `recipe_boxes`
 
 | **column name** | **data type** | **details**           |
@@ -37,4 +43,16 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
+* `belongs_to :user`
+
 ### `comments`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `body`          | text          | not null              |
+| `user_id`       | bigint        | not null              |
+| `recipe_id`     | bigint        | not null              |
+
+* `belongs_to :recipe`
+* `has_one :user`
