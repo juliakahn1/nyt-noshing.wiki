@@ -2,7 +2,7 @@
 
 _WIP:_ [NYT Noshing live](google.com)
 
-+ [Features List](features-list)
++ [Features list](feature-list)
 
 
 
