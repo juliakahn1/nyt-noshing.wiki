@@ -1,4 +1,4 @@
-# NYT Noshing Design Documents
+# NYT Noshing design documents
 
 _WIP:_ [NYT Noshing live](google.com)
 
