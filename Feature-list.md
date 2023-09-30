@@ -34,6 +34,7 @@ NYT Noshing, a NYT Cooking clone, is a recipe repository app that allows users t
 
 * Signed-in users can visit a recipe's show page to leave a comment
 * Signed-in users can mark a recipe as "Cooked" (in their Recipe Box, this allows users to filter recipes they've saved)
+* Users can save recipes into their Recipe Box
 
 ### 6. User profile page ("Recipe Box") | 2-3 days
 
