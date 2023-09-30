@@ -21,6 +21,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 
 * `has_many :recipe_boxes`
 * `has_many :comments`
+* Images stored in AWS
 
 
 ### `recipe_boxes`
