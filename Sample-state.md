@@ -8,6 +8,16 @@
   }
 
   users: {
+    1: {
+      id: 1,
+      email: "example@email.com",
+      recipeBoxId: 1
+    },
+    2: {
+      id: 2,
+      email: "anotherexample@email.com",
+      recipeBoxId: 2
+    }
   }
 
   ui: {
