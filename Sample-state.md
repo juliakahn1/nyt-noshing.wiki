@@ -35,7 +35,7 @@
         recipeId: 1
       }
     }
-    users: {
+    user: {
       1: {
         id: 1,
         email: "example@email.com",
