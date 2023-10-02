@@ -68,7 +68,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 
 * `has_many :comments, dependent: :destroy`
 * `has_one :recipe_box, dependent: :destroy`
-* `has_many :recipes_saved, through: :recipe_box, source: :recipes_inside` (from `user` table => `recipe_boxes table => `recipes_in_boxes' table) 
+* `has_many :recipes_saved, through: :recipe_box, source: :recipes_inside` (from `user` table => `recipe_boxes table` => `recipes_in_boxes' table) 
 
 
 ### `notes`
