@@ -70,7 +70,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 * `has_many :recipes, through :recipe_box`
 
 
-### `comments`
+### `notes`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
