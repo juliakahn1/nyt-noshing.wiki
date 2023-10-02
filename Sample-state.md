@@ -67,6 +67,6 @@
     login: ["Incorrect username or password combination."],
     emptyNote: ["Recipe notes cannot be empty."]
   }
-  session: { currentUserId: #}
+  session: { currentUserId: 1}
 }
 ```
