@@ -16,6 +16,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `preparation`   | text          | not null                  |
 | `rating`        | integer       | not null                  |
 | `tags`          | string        | not null                  |
+| `image_url`     | string        | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
@@ -48,8 +49,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `updated_at`    | datetime      | not null              |
 |                 |               |                       |
 
-* `has_many :recipes` 
-* `has_many :boxes`
+* `has_many :recipes_inside` 
+* `has_many :box_origins`
 * `unique index on :recipe_id and :recipe_box_id` (so recipe cannot be added to a recipe box more than once)
 
 
@@ -65,9 +66,9 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
 
-* `has_many :comments`
+* `has_many :comments, dependent: :destroy`
 * `has_one :recipe_box, dependent: :destroy`
-* `has_many :recipes, through :recipe_box`
+* `has_many :recipes_saved, through: :recipe_box, source: :recipes_inside` (from `user` table => `recipe_boxes table => `recipes_in_boxes' table) 
 
 
 ### `notes`
@@ -78,6 +79,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `body`          | text          | not null              |
 | `user_id`       | bigint        | not null, indexed, foreign key|
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
+| `created_at`      | datetime      | not null                   |
+| `updated_at`      | datetime      | not null                   |
 
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
