@@ -40,11 +40,6 @@
         id: 1,
         email: "example@email.com",
         recipeBoxId: 1
-      },
-      2: {
-        id: 2,
-        email: "anotherexample@email.com",
-        recipeBoxId: 2
       }
     }
     recipeBoxes: {
@@ -52,11 +47,6 @@
         id: 1,
         userId: 1,
         recipes: [1, 2]
-      }
-      2: {
-        id: 2,
-        userId: 2,
-        recipes: [2]
       }
     }
   }
