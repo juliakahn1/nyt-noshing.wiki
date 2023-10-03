@@ -5,6 +5,7 @@
 ### `recipes`
 
 * `GET /api/recipes` returns all recipes for Recipe Search feature
+   * for recipes in recipe boxes, use `recipes_in_boxes` association/joins table
 * `GET /api/recipes/:id` single recipe show page
 
 
@@ -17,6 +18,10 @@
 * `GET /api/recipeboxes/:id` single recipe box for one user
 
 ### `notes`
+
+* `POST /api/notes/` creates a note
+* `PATCH /api/notes/:id` edits a note
+* `DELETE /api/notes/:id` deletes a note
 
 ### `session`
 
