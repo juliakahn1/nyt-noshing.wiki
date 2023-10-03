@@ -20,39 +20,25 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-* `has_many :recipe_boxes`
+* `has_many :saves`
 * `has_many :notes`
 * Images stored in AWS
 
-
-### `recipe_boxes`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `user_id`       | bigint        | not null, indexed, foreign key|
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-* `has_many :recipes`
-* `belongs_to :user`
-
-
-### `recipes_in_boxes`
+### `saved_recipes`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
 | `cooked`        | boolean       | not null              |
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
-| `recipe_box_id` | bigint        | not null, indexed, foreign key|
+| `user_id`       | bigint        | not null, indexed, foreign key|
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 |                 |               |                       |
 
-* `belongs_to :recipe_box`
+* `belongs_to :user`
 * `belongs_to :recipe`
-* `unique index on :recipe_id and :recipe_box_id` (so recipe cannot be added to a recipe box more than once)
+* `unique index on :recipe_id and :user_id` (so recipe cannot be saved more than once)
 
 
 ### `users`
@@ -68,9 +54,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `updated_at`      | datetime      | not null                   |
 
 * `has_many :notes, dependent: :destroy`
-* `has_one :recipe_box, dependent: :destroy`
-* `has_many :recipes_saved, through: :recipe_box, source: :recipes` (from `user` table => `recipe_boxes table` => `recipes_in_boxes' table) 
-
+* `has_many :saved_recipes, dependent: :destroy`
+* `has_many :recipes, through: :saved_recipes`
 
 ### `notes`
 
