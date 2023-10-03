@@ -50,8 +50,8 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `updated_at`    | datetime      | not null              |
 |                 |               |                       |
 
-* `has_many :recipes_inside` 
-* `has_many :box_origins`
+* `belongs_to :recipe_box`
+* `belongs_to :recipe`
 * `unique index on :recipe_id and :recipe_box_id` (so recipe cannot be added to a recipe box more than once)
 
 
@@ -69,7 +69,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 
 * `has_many :notes, dependent: :destroy`
 * `has_one :recipe_box, dependent: :destroy`
-* `has_many :recipes_saved, through: :recipe_box, source: :recipes_inside` (from `user` table => `recipe_boxes table` => `recipes_in_boxes' table) 
+* `has_many :recipes_saved, through: :recipe_box, source: :recipes` (from `user` table => `recipe_boxes table` => `recipes_in_boxes' table) 
 
 
 ### `notes`
