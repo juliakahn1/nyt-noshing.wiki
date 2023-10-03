@@ -12,7 +12,7 @@
 
 ### `users`
 
-* `GET /api/users/:id' shows user's saved recipes in Recipe Box
+* `GET /api/users/:id` shows user's saved recipes in Recipe Box
 * `POST /api/users` sign up
 
 ### `saved_recipes`
