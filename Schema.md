@@ -43,6 +43,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
+| `cooked`        | boolean       | not null              |
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
 | `recipe_box_id` | bigint        | not null, indexed, foreign key|
 | `created_at`    | datetime      | not null              |
