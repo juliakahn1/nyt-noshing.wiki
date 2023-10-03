@@ -17,6 +17,10 @@
 
 * `GET /api/recipeboxes/:id` single recipe box for one user
 
+### `recipes_in_boxes`
+
+* `POST /api/recipesinboxes` adds recipe to a user's Recipe Box
+
 ### `notes`
 
 * `POST /api/notes/` creates a note
