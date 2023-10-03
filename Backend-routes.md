@@ -20,6 +20,7 @@
 ### `recipes_in_boxes`
 
 * `POST /api/recipesinboxes` adds recipe to a user's Recipe Box
+* `DELETE /api/recipesinboxes/:id` removes recipe from a user's Recipe Box
 
 ### `notes`
 
