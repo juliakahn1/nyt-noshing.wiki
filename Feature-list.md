@@ -17,7 +17,7 @@ NYT Noshing, a NYT Cooking clone, is a recipe repository app that allows users t
 * Header: site logo/title, search bar, login/subscribe button OR Recipe Box/account side panel
 * Navigation bar: hover-to-dropdown menus for recipes and themes (What to Cook, Recipes, About Us) 
 
-### 4. Recipe show pages | 2-3 days
+### 4. Recipe show pages | 3 days
 
 * Recipe metadata (name, author, blurb, image)
 * Preparation duration time
