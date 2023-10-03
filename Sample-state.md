@@ -42,11 +42,18 @@
         recipeBoxId: 1
       }
     }
-    recipeBoxes: {
+    savedRecipes: {
       1: {
         id: 1,
         userId: 1,
-        recipes: [1, 2]
+        recipeId: 1,
+        cooked: true
+      }
+      2: {
+        id: 2,
+        userId: 1,
+        recipeId: 2,
+        cooked: false
       }
     }
   }
