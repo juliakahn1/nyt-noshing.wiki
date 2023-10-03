@@ -5,6 +5,8 @@
 ### `recipes`
 
 * `GET /api/recipes` returns all recipes for Recipe Search feature
+* `GET /api/recipes/:id` single recipe show page
+
 
 ### `users`
 
