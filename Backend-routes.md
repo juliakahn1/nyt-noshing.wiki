@@ -1,5 +1,9 @@
 # Backend routes
 
+## HTML 
+
+* `GET /` - `StaticPagesController#FrontendIndex`
+
 ## API endpoints
 
 ### `recipes`
