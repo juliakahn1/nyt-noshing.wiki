@@ -12,6 +12,10 @@
 
 * `POST api/users` sign up
 
+### `recipe_boxes`
+
+* `GET /api/recipeboxes/:id` single recipe box for one user
+
 ### `notes`
 
 ### `session`
