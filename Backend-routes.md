@@ -12,16 +12,13 @@
 
 ### `users`
 
-* `POST api/users` sign up
+* `GET /api/users/:id' shows user's saved recipes in Recipe Box
+* `POST /api/users` sign up
 
-### `recipe_boxes`
+### `saved_recipes`
 
-* `GET /api/recipeboxes/:id` single recipe box for one user
-
-### `recipes_in_boxes`
-
-* `POST /api/recipesinboxes` adds recipe to a user's Recipe Box
-* `DELETE /api/recipesinboxes/:id` removes recipe from a user's Recipe Box
+* `POST /api/saved_recipes` adds a recipe to a user's Recipe Box
+* `DELETE /api/saved_recipes/:id` removes recipe from a user's Recipe Box
 
 ### `notes`
 
