@@ -71,14 +71,14 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
 
-### `rating`
+### `recipe_ratings`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
 | `user_id`       | bigint        | not null, indexed, foreign key|
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
-| `rating`        | integer       | not null, indexed, foreign key, between 1-5 |
+| `rating`        | integer       | not null, between 1-5 |
 | `created_at`    | datetime      | not null                   |
 | `updated_at`    | datetime      | not null                   |
 
