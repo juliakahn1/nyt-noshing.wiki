@@ -2,32 +2,33 @@
 
 ### 1. Hosting (2 days)
 
-### 2. New account creation, login, and guest/demo login | 2 days
+### 2. New account creation, login, and guest/demo login (10/6/23) 2 days
 
 * Users can sign up, sign in, and log out
 * Users can use a demo log in to demo the site
 * If not signed in, users cannot access certain features (recipe show pages, commenting, rating)
 
-### 3. Recipe index | 2-3 days
+### 3. Recipes (10/10/23) 3-4 days
 
 * Initial render of site loads the recipe index page, where any user (signed in or not) can browse
+* Signed in users can view recipe show pages; unsigned in users are prompted to sign in or up with a modal
+* Recipe show pages include recipe metadata
 
-### 4. Recipe show pages: comments, ratings, and "Mark as Cooked" tags | 2-3 days
+### 4. Recipe reviews, ratings, and saves (10/13/23) 2-3 days
 
-* Signed-in users can visit a recipe's show page to:
-   * See all recipe metadata
-   * Comment on a recipe
-   * Rate a recipe
-   * Save a recipe to their Recipe Box
-   * Mark a recipe as "Cooked"
-* If not signed in, modal appears and prompts user to sign in or create account
+* Signed in users can:
+   * leave notes on a recipe and delete them
+   * rate a recipe on a scale of 1-5
+   * save a recipe to their "Recipe Box" 
 
-### 5. User profile page ("Recipe Box") | 2-3 days
+### 5. User dashboard: "Recipe Box" (10/16/23) 2-3 days
 
-* Users can see "Saved Recipes" and filter by "cooked" or their own high ratings
-* "Saved Recipes" are further segmented by categories: meals, food type, drinks, diet, etc. (based on tags)
+* Signed in users can:
+   * see the recipes they've saved
+   * filter by what they've marked as "cooked"
+   * MVP: filter by pre-assigned categories
 
-### 6. Search recipes | 2 days
+### 6. Search recipes (10/18/23) 2 days
 
 * Users can search for recipes
 
