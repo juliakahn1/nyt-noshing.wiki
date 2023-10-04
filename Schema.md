@@ -14,7 +14,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `ingredients`   | text          | not null                  |
 | `cook_time`     | string        | not null                  |
 | `preparation`   | text          | not null                  |
-| `rating`        | integer       | not null                  |
+| `calculated_rating`        | integer       | not null                  |
 | `tags`          | string        | not null                  |
 | `image_url`     | string        | not null                  |
 | `created_at`    | datetime      | not null                  |
@@ -22,6 +22,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 
 * `has_many :saves`
 * `has_many :notes`
+* `has_many :ratings`
 * Images stored in AWS
 
 ### `saved_recipes`
@@ -56,6 +57,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 * `has_many :notes, dependent: :destroy`
 * `has_many :saved_recipes, dependent: :destroy`
 * `has_many :recipes, through: :saved_recipes`
+* `has_many :ratings`
 
 ### `notes`
 
@@ -67,6 +69,20 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
 | `created_at`      | datetime      | not null                   |
 | `updated_at`      | datetime      | not null                   |
+
+* `belongs_to :recipe`
+* `belongs_to :user, dependent: :destroy`
+
+### `rating`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `user_id`       | bigint        | not null, indexed, foreign key|
+| `recipe_id`     | bigint        | not null, indexed, foreign key|
+| `rating`        | integer       | not null, indexed, foreign key, between 1-5 |
+| `created_at`    | datetime      | not null                   |
+| `updated_at`    | datetime      | not null                   |
 
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
