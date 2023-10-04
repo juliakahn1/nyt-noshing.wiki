@@ -42,7 +42,6 @@
       1: {
         id: 1,
         email: "example@email.com",
-        recipeBoxId: 1
       }
     }
     savedRecipes: {
