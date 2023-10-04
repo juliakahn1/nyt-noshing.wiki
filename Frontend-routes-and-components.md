@@ -3,22 +3,22 @@
 * `/`
    * `NavBar`
    * `RecipeIndex`
-      * `RecipeItem` — a tile
+      * `RecipeItem` (a tile)
       * `RecipeHScroll`
    * `Footer`
-* `/:topicName`
+* `/:topicName` (accessed from NavBar category)
    * `TopicIndex`
       * `HeroBar`
       * `RecipeItem`
 * `/:recipeName`
-   * `SessionForm` — show pages trigger new session, if none
+   * `SessionForm` (show pages trigger new session modal, if none)
    * `RecipeShow`
       * `RecipeItem`
    * `NoteForm`
    * `NoteIndex`
 * `/recipeBox/:userId`
-   * `RecipeIndex`
+   * `RecipeBoxIndex`
       * `RecipeItem`
-   * `RecipeBoxNav`
+   * `RecipeBoxNavBar`
 * `/search/:searchTerm`
    * `RecipeItem`
