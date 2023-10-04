@@ -14,7 +14,6 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 | `ingredients`   | text          | not null                  |
 | `cook_time`     | string        | not null                  |
 | `preparation`   | text          | not null                  |
-| `calculated_rating`        | integer       | not null                  |
 | `tags`          | string        | not null                  |
 | `image_url`     | string        | not null                  |
 | `created_at`    | datetime      | not null                  |
