@@ -16,7 +16,6 @@
 
 ### `users`
 
-* `GET /api/users/:id` shows user's saved recipes in Recipe Box (maybe custom route?) 
 * `POST /api/users` sign up
 
 ### `saved_recipes`
