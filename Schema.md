@@ -71,7 +71,7 @@ How to incorporate the `recipes_in_boxes` join table between `recipes` and `reci
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
 
-### `recipe_ratings`
+### `ratings`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
