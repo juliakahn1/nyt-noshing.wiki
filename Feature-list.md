@@ -14,18 +14,18 @@
 * Signed in users can view recipe show pages; unsigned in users are prompted to sign in or up with a modal
 * Recipe show pages include recipe metadata
 
-### 4. Recipe reviews, ratings, and saves (10/13/23) 2-3 days
+### 4. Recipe notes (reviews) and ratings (10/13/23) 2-3 days
 
 * Signed in users can:
    * leave notes on a recipe and delete them
    * rate a recipe on a scale of 1-5
-   * save a recipe to their "Recipe Box" 
 
 ### 5. User dashboard: "Recipe Box" (10/16/23) 2-3 days
 
 * Signed in users can:
-   * see the recipes they've saved
-   * filter by what they've marked as "cooked"
+   * save recipes to their Recipe Boxes
+   * see the recipes they've saved 
+   * filter by what they've marked as "cooked" in the Recipe Box
    * MVP: filter by pre-assigned categories
 
 ### 6. Search recipes (10/18/23) 2 days
