@@ -6,11 +6,11 @@
       * `RecipeItem` (a tile)
       * `RecipeHScroll`
    * `Footer`
-* `/:topicName` (accessed from NavBar category)
+* `/topic/:topicName` (accessed from NavBar category)
    * `TopicIndex`
       * `HeroBar`
       * `RecipeItem`
-* `/:recipeName`
+* `/recipe/:recipeName`
    * `SessionForm` (show pages trigger new session modal, if none)
    * `RecipeShow`
       * `RecipeItem`
