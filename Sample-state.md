@@ -3,7 +3,7 @@
 * At any one time, there is a maximum of one user signed in
 * The `savedRecipes` pertain to the current user
 
-```
+``` javascript
 {
   entities: {
     recipes: {
