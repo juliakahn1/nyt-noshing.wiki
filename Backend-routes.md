@@ -19,7 +19,6 @@
 
 ### `saved_recipes`
 
-* `GET /api/saved_recipes/:userId` gets all recipes saved by current user
 * `POST /api/saved_recipes` adds a recipe to a user's Recipe Box
 * `DELETE /api/saved_recipes/:id` removes recipe from a user's Recipe Box
 
