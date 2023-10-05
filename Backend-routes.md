@@ -9,7 +9,6 @@
 ### `recipes`
 
 * `GET /api/recipes` returns all recipes
-   * for recipes in recipe boxes, use `recipes_in_boxes` association/joins table
 * `GET /api/recipes/:id` single recipe show page
    * for notes on a single recipe, use the association with `notes` table
 
