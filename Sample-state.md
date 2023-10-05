@@ -16,7 +16,7 @@
         cookTime: "36 hours",
         preparation: ["Place the brisket in your baking pan and rub with French onion soup mix, then cover in cocktail sauce.", "Put baking pan in the fridge and let brisket marinate overnight.", "10 hours before serving, preheat oven to 250 degrees."],
         tags: ["dinner"],
-        image_url: www.fakeimage.com
+        image_url: "www.fakeimage.com"
       }
       2: {
         id: 2,
@@ -27,7 +27,7 @@
         cookTime: "2 hours, plus 4 hours for rising",
         preparation: ["Prepare the dough: In a small saucepan or a bowl in the microwave, warm the milk until it’s lukewarm but not hot (about 110 degrees). Add yeast and a pinch of sugar and let sit for 5 to 10 minutes, until slightly foamy.", "In an electric mixer fitted           with the dough hook, or in a food processor, mix together flour, ⅓ cup sugar, the salt, the vanilla, the lemon zest (if using) and the  nutmeg. (If you don't have a mixer or processor, use a large bowl and a wooden spoon.) Beat or process in the yeast mixture and eggs  until the dough comes together in a soft mass, about 2 minutes. If the dough sticks to the side of the bowl and doesn’t come together,  add a tablespoon more flour at a time until it does, beating very well in between additions."],
         tags: ["dessert", "brunch"],
-        image_url: www.fakeimage.com
+        image_url: "www.fakeimage.com"
       }
     }
     notes: {
