@@ -76,7 +76,8 @@
   session: { 
     user : {
       id: 1,
-      email: 'julia@email.com'}
+      email: 'julia@email.com'
+     }
    }
 }
 ```
