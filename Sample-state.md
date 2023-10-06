@@ -73,6 +73,10 @@
     login: ["Incorrect username or password combination."],
     emptyNote: ["Recipe notes cannot be empty."]
   }
-  session: { currentUserId: 1}
+  session: { 
+    user : {
+      id: 1,
+      email: 'julia@email.com'}
+   }
 }
 ```
