@@ -2,7 +2,7 @@
 
 NYT Noshing, a [NYT Cooking](https://cooking.nytimes.com/) clone, is a recipe repository app that allows users to browse, read, save, and comment on recipes
 
-_WIP:_ [NYT Noshing live](google.com)
+[NYT Noshing live](https://nytnoshing.onrender.com)
 
 + [Features list](feature-list)
 + [Schema](schema)
