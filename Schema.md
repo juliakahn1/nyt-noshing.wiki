@@ -59,10 +59,11 @@
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
 | `body`          | text          | not null              |
+| `name`          | text          | not null              |
 | `user_id`       | bigint        | not null, indexed, foreign key|
 | `recipe_id`     | bigint        | not null, indexed, foreign key|
-| `created_at`      | datetime      | not null                   |
-| `updated_at`      | datetime      | not null                   |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 
 * `belongs_to :recipe`
 * `belongs_to :user, dependent: :destroy`
