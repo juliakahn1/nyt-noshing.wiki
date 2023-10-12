@@ -32,6 +32,7 @@
       1: { 
         id: 1, 
         body: "No way! MY mom makes the best brisket!",
+        name: "Gulliver",
         userId: 2, 
         recipeId: 1
       }
