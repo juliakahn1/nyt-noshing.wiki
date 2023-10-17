@@ -58,9 +58,9 @@
     }
   }
   modals: {
-    "signin": null,
-    "login": true,
-    "sidePanel": null
+    signin: null,
+    login: true,
+    sidePanel: null
   }
   errors: {
     login: ["Incorrect username or password combination."],
