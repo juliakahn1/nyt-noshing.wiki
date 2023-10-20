@@ -10,6 +10,9 @@
       id: 1,
       name: "Hard boiled egg",
       author: "Julia",
+      avgRating: 3,
+      numRatings: 6,
+      currentUserRating: 1,
       blurb: "Perfect for a quick breakfast or combining with something. Tuna salad, let's say.",
       ingredients: ["12 eggs"],
       yield: "12 eggs",
@@ -49,14 +52,6 @@
       }
     }
   }
-  ratings: {
-    1: {
-      id: 1,
-      user_id: 2,
-      recipe_id: 1, 
-      rating: 4
-    }
-  }
   modals: {
     signin: null,
     login: true,
@@ -64,7 +59,7 @@
   }
   errors: {
     login: ["Incorrect username or password combination."],
-    emptyNote: ["Recipe notes cannot be empty."]
+    emptyNote: ["Name cannot be empty."]
   }
   session: { 
     user : {
